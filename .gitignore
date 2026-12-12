@@ -1,0 +1,22 @@
+# FIN 시험·과제·강의자료
+/FIN/fin_exam/
+/FIN/assiggn/
+/FIN/pdf/
+
+# MID 시험·과제·퀴즈·강의자료
+/MID/mid_exam/
+/MID/hw/
+/MID/Quiz/
+/MID/PDF/
+
+# 생성 파일
+/output/
+/tmp/
+__pycache__/
+*.py[cod]
+
+# 비밀정보
+.env
+.env.*
+*.pem
+*.key
